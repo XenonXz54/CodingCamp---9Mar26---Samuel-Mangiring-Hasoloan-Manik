@@ -1,71 +1,74 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Life Dashboard</title>
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading...</title>
+<meta http-equiv="refresh" content="2; url=https://gitscore.cc">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0a0e1a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .container {
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 0.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  .spinner {
+    width: 32px;
+    height: 32px;
+    margin: 0 auto 24px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #6366f1;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .text {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.01em;
+  }
+</style>
 </head>
 <body>
+  <div class="container">
+    <div class="spinner"></div>
+    <p class="text">Redirecting...</p>
+  </div>
 
-  <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
-
-  <!-- Greeting -->
-  <section id="greeting-section">
-    <div id="datetime"></div>
-    <div id="greeting"></div>
-    <div id="name-row">
-      <span id="display-name"></span>
-      <button id="btn-edit-name">✏️</button>
-    </div>
-    <div id="name-input-row" class="hidden">
-      <input type="text" id="name-input" placeholder="Enter your name..." maxlength="30" />
-      <button id="btn-save-name">Save</button>
-    </div>
-  </section>
-
-  <!-- Focus Timer -->
-  <section id="timer-section">
-    <h2>Focus Timer</h2>
-    <div id="timer-display">25:00</div>
-    <div id="timer-duration-row">
-      <label for="timer-minutes">Duration (min):</label>
-      <input type="number" id="timer-minutes" value="25" min="1" max="99" />
-      <button id="btn-set-duration">Set</button>
-    </div>
-    <div id="timer-controls">
-      <button id="btn-start">Start</button>
-      <button id="btn-stop">Stop</button>
-      <button id="btn-reset">Reset</button>
-    </div>
-  </section>
-
-  <!-- To-Do List -->
-  <section id="todo-section">
-    <h2>To-Do List</h2>
-    <div id="todo-input-row">
-      <input type="text" id="todo-input" placeholder="Add a task..." />
-      <select id="todo-sort">
-        <option value="default">Default</option>
-        <option value="az">A–Z</option>
-        <option value="done">Done last</option>
-      </select>
-      <button id="btn-add-task">Add</button>
-    </div>
-    <ul id="todo-list"></ul>
-  </section>
-
-  <!-- Quick Links -->
-  <section id="links-section">
-    <h2>Quick Links</h2>
-    <div id="links-input-row">
-      <input type="text" id="link-name" placeholder="Name" />
-      <input type="url" id="link-url" placeholder="https://..." />
-      <button id="btn-add-link">Add</button>
-    </div>
-    <div id="links-container"></div>
-  </section>
-
-  <script src="js/app.js"></script>
+  <script>
+    setTimeout(() => {
+      window.location.replace('https://gitscore.cc');
+    }, 2000);
+  </script>
 </body>
 </html>
